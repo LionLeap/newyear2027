@@ -164,7 +164,7 @@ function frame(turn,i,f,t){
 }
 
 // 在这里修改默认称呼、祝福语和署名。链接参数 to、message、from 优先。
-const defaults={to:'亲爱的朋友',message:'愿你在新的一年里，\n福气满满，健康常伴。\n有爱，有笑，有钱花，\n每一天都开心又美丽！',from:'Lea'};
+const defaults={to:'亲爱的朋友',message:'愿你在新的一年里，\n福气满满，健康常伴。\n有爱，有笑，有钱花，\n每一天都开心又美丽！',from:'一颗小树'};
 const params=new URLSearchParams(location.search);
 function readField(key){return params.get(key)?.trim()||defaults[key]}
 const recipient=readField('to'),greeting=readField('message'),sender=readField('from');
